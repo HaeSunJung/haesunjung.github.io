@@ -49,7 +49,7 @@ window.PUBLICATIONS = [
   },
   {
     type: "conference", topic: "crypto", year: 2026,
-    authors: "Chang, H.†, Han, M.†, Lee, H.*, & Jung, H. S.",
+    authors: "Chang, H.†, Han, M.†, Lee, H.*, & Jung, H. S.*",
     title: "비트코인 거래전략에서 조건부 진입 적용에 따른 성과 변화 분석",
     map_text: "Analysis of performance changes from applying conditional entry in Bitcoin trading strategies",
     venue: "2026 KSII Fall Conference",
