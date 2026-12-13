@@ -1,17 +1,22 @@
 /*
+  논문 목록 (최신순)
+  ------------------------------------------------------------------
+  논문을 추가하려면 아래 블록 하나를 복사해 목록 맨 위에 붙여 넣고 내용을 고치면 됩니다.
+  번호(J27, C9 등)와 연도 버튼, 주제별 개수, 소개 카드의 숫자는 자동으로 바뀝니다.
 
-    type    "journal" (학술지) 또는 "conference" (학술대회)
-    topic   "crypto" (Crypto & finance), "esg" (ESG), "society" (AI & society)
-    year    목록에서 묶이는 연도
-    authors 저자 표기. "Jung, H. S."는 자동으로 굵게 표시
-    title   논문 제목
-    venue   학술지 또는 학술대회 이름
-    details 권(호), 페이지 또는 논문 번호 (없으면 "")
-    doi     DOI (없으면 ""). 제목에 링크
-    note    색인·JCR 정보 등 (없으면 "")
+    type     "journal" (학술지) 또는 "conference" (학술대회)
+    topic    "crypto" (Crypto & finance), "esg" (ESG), "society" (AI & society)
+    year     목록에서 묶이는 연도
+    authors  저자 표기. "Jung, H. S."는 자동으로 굵게 표시됩니다.
+    title    논문 제목
+    venue    학술지 또는 학술대회 이름
+    details  권(호), 페이지 또는 논문 번호 (없으면 "")
+    doi      DOI (없으면 ""). 있으면 오른쪽에 DOI 버튼이 생깁니다.
+    note     색인·JCR 정보 (없으면 ""). 여기에 Q1~Q4, "Top 5%"가 들어 있으면 오른쪽 등급 배지로도 표시됩니다.
     map_text (선택) 한글 제목 논문의 영문 번역. 논문 지도의 위치 계산에만 쓰이고 화면에는 나오지 않습니다.
 
   논문을 추가한 뒤 논문 지도까지 갱신하려면 tools/build_map.py 를 실행합니다 (README 참고).
+  실행하지 않아도 사이트는 동작하며, 새 논문은 지도의 빈 자리에 연결선 없이 놓입니다.
 */
 window.PUBLICATIONS = [
   /* ---------- 2026 ---------- */
@@ -46,7 +51,7 @@ window.PUBLICATIONS = [
     type: "conference", topic: "crypto", year: 2026,
     authors: "Chang, H.†, Han, M.†, Lee, H.*, & Jung, H. S.",
     title: "비트코인 거래전략에서 조건부 진입 적용에 따른 성과 변화 분석",
-    map_text: "Analysis of learning patterns and socio-emotional interactions in AI-based early childhood education services",
+    map_text: "Analysis of performance changes from applying conditional entry in Bitcoin trading strategies",
     venue: "2026 KSII Fall Conference",
     details: "",
     doi: "",
