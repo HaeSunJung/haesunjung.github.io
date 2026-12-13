@@ -22,7 +22,7 @@ window.PUBLICATIONS = [
   /* ---------- 2026 ---------- */
   {
     type: "journal", topic: "crypto", year: 2026,
-    authors: "Lee, H., & Jung, H. S.",
+    authors: "Jung, H. S., & Lee, H.",
     title: "Discourse frames and their temporal associations with media attention under technological uncertainty: evidence from bitcoin–quantum discourse",
     venue: "Humanities and Social Sciences Communications",
     details: "",
